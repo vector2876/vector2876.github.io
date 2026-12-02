@@ -1,0 +1,1284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我试着把我第一次经历写出来_首次经历纪实_个人故事写作</title>
+<meta name="description" content="我试着把我第一次经历写出来，汇集第一次经历纪实作品、写作方法、投稿动态与真实读者评论，适合想记录人生初次体验、练习非虚构写作的读者查看。">
+<meta name="keywords" content="第一次经历纪实,初次体验记录,个人故事写作,非虚构写作方法,人生第一次">
+<style>
+:root{
+  --bg:#f6f3ee;
+  --paper:#fffdf9;
+  --ink:#242019;
+  --ink-2:#4a443a;
+  --ink-3:#7a7264;
+  --line:#e3dbcd;
+  --line-strong:#cfc3ad;
+  --brand:#7a4b2a;
+  --brand-deep:#5a3418;
+  --accent:#b5442c;
+  --accent-soft:#f3e2da;
+  --gold:#c19a4b;
+  --teal:#2f6a63;
+  --teal-soft:#e2eeeb;
+  --shadow-sm:0 1px 2px rgba(60,40,20,.06),0 2px 6px rgba(60,40,20,.05);
+  --shadow-md:0 4px 14px rgba(60,40,20,.09);
+  --radius:10px;
+  --radius-sm:6px;
+  --max:1300px;
+  --sticky-h:96px;
+  --font: "Noto Serif SC","Songti SC","SimSun",Georgia,"Times New Roman",serif;
+  --font-sans: "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--font);line-height:1.35;margin:0}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent);text-decoration:underline}
+img{max-width:100%;display:block}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.4em}
+li{margin-bottom:.35em}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+
+/* ============ 吸顶公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#fff5e8;
+  font-family:var(--font-sans);
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.announce-inner{
+  max-width:var(--max);margin:0 auto;padding:8px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none;box-shadow:0 0 0 3px rgba(193,154,75,.25)}
+.announce b{color:#ffe6b8;font-weight:600}
+.announce .ann-links{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+.announce .ann-links a{color:#f3dcb6;text-decoration:none;border-bottom:1px dotted rgba(243,220,182,.5)}
+.announce .ann-links a:hover{color:#fff;text-decoration:none}
+
+/* ============ 页头 ============ */
+.site-header{
+  position:sticky;top:34px;z-index:55;
+  background:rgba(255,253,249,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(255,255,255,.6);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-size:16.5px;font-weight:700;color:var(--brand-deep);letter-spacing:.01em}
+.brand-text span{font-family:var(--font-sans);font-size:11px;color:var(--ink-3);letter-spacing:.14em}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;font-family:var(--font-sans);font-size:13.5px;margin-left:auto}
+.main-nav a{
+  padding:6px 11px;border-radius:20px;color:var(--ink-2);text-decoration:none;
+  transition:background .15s,color .15s;
+}
+.main-nav a:hover{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.header-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:190px;padding:7px 30px 7px 12px;border:1px solid var(--line-strong);
+  border-radius:20px;background:var(--paper);font-family:var(--font-sans);
+  font-size:13px;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(122,75,42,.12)}
+.search-wrap .s-icon{position:absolute;right:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;pointer-events:none;opacity:.55}
+.btn-sub{
+  font-family:var(--font-sans);font-size:13px;padding:7px 16px;border-radius:20px;
+  background:var(--brand-deep);color:#fff3e2;border:1px solid var(--brand-deep);
+  cursor:pointer;transition:background .15s;
+}
+.btn-sub:hover{background:var(--accent);border-color:var(--accent)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% -12%,rgba(193,154,75,.20),transparent 62%),
+    radial-gradient(760px 340px at 6% 8%,rgba(47,106,99,.12),transparent 60%),
+    linear-gradient(180deg,#fbf8f2,#f4efe6);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:46px 20px 40px;
+  display:grid;grid-template-columns:1.25fr .95fr;gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  font-family:var(--font-sans);font-size:12px;letter-spacing:.22em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:10px;
+}
+.hero-eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{
+  font-size:clamp(28px,3.5vw,42px);font-weight:700;color:var(--brand-deep);
+  letter-spacing:.01em;margin-bottom:16px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{
+  font-size:16px;color:var(--ink-2);max-width:560px;margin-bottom:18px;
+}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:24px;font-family:var(--font-sans);font-size:12.5px;color:var(--ink-3)}
+.hero-meta b{color:var(--brand-deep);font-family:var(--font);font-size:16px;display:block;line-height:1.2}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{
+  display:inline-block;padding:11px 24px;border-radius:8px;background:var(--brand-deep);
+  color:#fff6e8;font-family:var(--font-sans);font-size:14px;text-decoration:none;
+  box-shadow:var(--shadow-sm);transition:transform .12s,background .15s;
+}
+.btn-primary:hover{background:var(--accent);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{
+  display:inline-block;padding:11px 22px;border-radius:8px;border:1px solid var(--line-strong);
+  background:var(--paper);color:var(--brand-deep);font-family:var(--font-sans);font-size:14px;text-decoration:none;
+}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;background:#fff}
+
+/* 首屏视觉：手稿纸页 + SVG */
+.hero-art{position:relative;min-height:320px}
+.hero-art svg{width:100%;height:auto;display:block}
+.hero-card{
+  position:absolute;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow-md);padding:12px 14px;
+  font-family:var(--font-sans);font-size:11.5px;color:var(--ink-2);
+}
+.hero-card b{display:block;font-family:var(--font);font-size:13px;color:var(--brand-deep);margin-bottom:2px}
+.hc-1{left:-6px;bottom:6px;width:170px;transform:rotate(-2.5deg)}
+.hc-2{right:0;top:-2px;width:158px;transform:rotate(2deg)}
+.hc-3{right:26px;bottom:-14px;width:150px;transform:rotate(-1deg)}
+
+/* ============ 布局骨架 ============ */
+.layout{
+  max-width:var(--max);margin:0 auto;padding:34px 20px 0;
+  display:grid;grid-template-columns:180px minmax(0,1fr) 268px;gap:30px;
+  align-items:start;
+}
+.col-left{position:sticky;top:calc(var(--sticky-h) + 8px)}
+.col-right{position:sticky;top:calc(var(--sticky-h) + 8px)}
+.panel{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);
+}
+.panel-pad{padding:16px 16px}
+.side-title{
+  font-family:var(--font-sans);font-size:11.5px;letter-spacing:.16em;color:var(--ink-3);
+  margin:0 0 10px;text-transform:uppercase;
+}
+/* 频道索引 */
+.chan-list{list-style:none;padding:0;margin:0;font-family:var(--font-sans);font-size:13.5px}
+.chan-list li{margin-bottom:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:var(--radius-sm);color:var(--ink-2);text-decoration:none;
+  transition:background .13s,color .13s;
+}
+.chan-list a:hover{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.chan-list a .num{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.chan-list a.active{background:var(--brand-deep);color:#fff3e2}
+.chan-list a.active .num{color:#e3c9a6}
+
+/* 主栏 */
+.main{min-width:0;display:flex;flex-direction:column;gap:26px}
+.section{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:21px;color:var(--brand-deep);font-weight:700;position:relative;padding-left:14px;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:2px;
+  background:linear-gradient(180deg,var(--accent),var(--gold));
+}
+.sec-head .sec-note{font-family:var(--font-sans);font-size:12.5px;color:var(--ink-3)}
+.sec-head .more{margin-left:auto;font-family:var(--font-sans);font-size:12.5px;color:var(--brand)}
+
+/* 概览 */
+.overview{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;box-shadow:var(--shadow-sm);
+  border-left:4px solid var(--gold);
+}
+.overview p{font-size:15.5px;color:var(--ink-2);line-height:1.9}
+.overview p:last-child{margin-bottom:0}
+
+/* 精选卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:box-shadow .18s,transform .18s;
+}
+.card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eae2d5}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-thumb .badge{
+  position:absolute;top:8px;left:8px;background:rgba(90,52,24,.9);color:#ffe9c9;
+  font-family:var(--font-sans);font-size:11px;padding:2px 8px;border-radius:11px;letter-spacing:.03em;
+}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:15.5px;color:var(--brand-deep);line-height:1.45}
+.card-body p{font-size:13px;color:var(--ink-2);line-height:1.7;margin:0;font-family:var(--font-sans)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.tag{
+  font-family:var(--font-sans);font-size:11px;padding:2px 8px;border-radius:11px;
+  background:var(--teal-soft);color:var(--teal);border:1px solid #cfe2dd;
+}
+.tag.warm{background:var(--accent-soft);color:var(--accent);border-color:#eccfc4}
+.card-foot{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-family:var(--font-sans);font-size:11.5px;color:var(--ink-3);
+  border-top:1px dashed var(--line);padding-top:8px;margin-top:2px;
+}
+.card-foot .heat{color:var(--accent);font-weight:600}
+
+/* 动态列表 */
+.dyn-list{list-style:none;padding:0;margin:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.dyn-list li{
+  display:grid;grid-template-columns:74px 1fr auto;gap:12px;align-items:baseline;
+  padding:12px 16px;border-bottom:1px solid var(--line);margin:0;
+  font-size:14px;
+}
+.dyn-list li:last-child{border-bottom:none}
+.dyn-list li:hover{background:#fdf9f1}
+.dyn-time{font-family:var(--font-sans);font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dyn-list b{color:var(--brand-deep);font-weight:600}
+.dyn-list .dyn-sum{color:var(--ink-2);font-size:13.5px;font-family:var(--font-sans)}
+.dyn-kind{font-family:var(--font-sans);font-size:11px;padding:1px 8px;border-radius:10px;background:#efe8da;color:#7a6a52;white-space:nowrap}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  display:block;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 13px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-sm);
+  transition:border-color .15s,background .15s,transform .15s;
+}
+.cat:hover{border-color:var(--brand);background:#fdf8ef;text-decoration:none;transform:translateY(-2px)}
+.cat b{display:block;font-size:15px;color:var(--brand-deep);margin-bottom:4px}
+.cat span{font-family:var(--font-sans);font-size:12px;color:var(--ink-3);line-height:1.6;display:block}
+.cat .cat-n{font-family:var(--font-sans);font-size:11px;color:var(--gold);display:block;margin-top:6px;letter-spacing:.08em}
+
+/* 深度解析 */
+.deep{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow-sm);
+}
+.deep h3{
+  font-size:17.5px;color:var(--brand-deep);margin:22px 0 10px;
+  padding-bottom:6px;border-bottom:1px dashed var(--line-strong);
+}
+.deep h3:first-of-type{margin-top:4px}
+.deep p{font-size:15.5px;color:var(--ink-2);line-height:1.9}
+.deep ul,.deep ol{font-size:15.5px;color:var(--ink-2);line-height:1.85}
+.deep li{margin-bottom:.5em}
+.deep li::marker{color:var(--gold)}
+.pullquote{
+  border-left:3px solid var(--gold);background:#fbf6ea;padding:12px 18px;
+  margin:18px 0;font-size:15px;color:var(--brand-deep);font-style:italic;
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+}
+.compare{width:100%;border-collapse:collapse;margin:16px 0;font-family:var(--font-sans);font-size:13.5px}
+.compare th,.compare td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+.compare th{background:#f2ebdd;color:var(--brand-deep);font-weight:600}
+.compare tr:nth-child(even) td{background:#fcf9f2}
+
+/* 体验指南：编号步骤 */
+.guide{display:grid;grid-template-columns:1fr;gap:14px}
+.step{
+  display:grid;grid-template-columns:46px 1fr;gap:14px;background:var(--paper);
+  border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow-sm);
+}
+.step-n{
+  width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:var(--brand-deep);color:#ffe9c9;font-size:19px;font-weight:700;flex:none;
+  font-family:var(--font);
+}
+.step h3{font-size:15.5px;color:var(--brand-deep);margin-bottom:5px}
+.step p{font-size:14px;color:var(--ink-2);margin:0;font-family:var(--font-sans);line-height:1.75}
+
+/* 引用卡 */
+.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.quote{
+  background:linear-gradient(160deg,#fdf8ee,#f8f1e2);border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow-sm);position:relative;
+}
+.quote::before{
+  content:"“";position:absolute;top:2px;left:12px;font-size:46px;color:var(--gold);opacity:.4;
+  font-family:Georgia,serif;line-height:1;
+}
+.quote p{font-size:14.5px;color:var(--ink-2);font-style:italic;margin:0 0 10px;padding-left:16px;line-height:1.8}
+.quote cite{font-family:var(--font-sans);font-style:normal;font-size:12.5px;color:var(--brand);display:block;padding-left:16px}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+details.qa{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);overflow:hidden;
+}
+details.qa summary{
+  cursor:pointer;padding:14px 18px;font-size:15px;color:var(--brand-deep);font-weight:600;
+  list-style:none;display:flex;align-items:flex-start;gap:10px;position:relative;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{
+  content:"问";font-family:var(--font-sans);font-size:11px;color:#fff;background:var(--brand);
+  border-radius:4px;padding:1px 6px;flex:none;margin-top:3px;letter-spacing:.05em;
+}
+details.qa summary::after{
+  content:"+";margin-left:auto;font-size:19px;color:var(--gold);line-height:1;flex:none;
+  transition:transform .18s;
+}
+details.qa[open] summary::after{transform:rotate(45deg)}
+details.qa .qa-body{padding:0 18px 16px 18px;font-size:14.5px;color:var(--ink-2);font-family:var(--font-sans);line-height:1.8}
+details.qa .qa-body p{margin:0 0 .6em}
+details.qa .qa-body p:last-child{margin-bottom:0}
+
+/* 评论 */
+.cmt-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:13px 15px;box-shadow:var(--shadow-sm);
+}
+.cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-sans);font-size:12px;color:#fff;font-weight:600;
+}
+.cmt-head b{font-family:var(--font-sans);font-size:13px;color:var(--brand-deep);font-weight:600}
+.cmt-head time{font-family:var(--font-sans);font-size:11px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:13.5px;color:var(--ink-2);margin:0;font-family:var(--font-sans);line-height:1.72}
+.cmt .ref{color:var(--brand);font-size:12.5px}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news{
+  display:grid;grid-template-columns:132px 1fr;gap:14px;background:var(--paper);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);
+}
+.news img{width:132px;height:100%;min-height:88px;object-fit:cover}
+.news-body{padding:11px 14px 12px 0}
+.news-body h3{font-size:15px;color:var(--brand-deep);margin-bottom:5px;line-height:1.45}
+.news-body p{font-size:13px;color:var(--ink-2);margin:0 0 6px;font-family:var(--font-sans);line-height:1.68}
+.news-meta{font-family:var(--font-sans);font-size:11.5px;color:var(--ink-3);display:flex;gap:12px}
+
+/* 相关推荐 标签索引 */
+.reco-cloud{display:flex;flex-wrap:wrap;gap:9px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-sm)}
+.reco-cloud a{
+  font-family:var(--font-sans);font-size:13px;padding:6px 14px;border-radius:18px;
+  border:1px solid var(--line-strong);background:#fbf7ee;color:var(--ink-2);text-decoration:none;
+  transition:all .14s;
+}
+.reco-cloud a:hover{background:var(--brand-deep);color:#fff3e2;border-color:var(--brand-deep);text-decoration:none}
+.reco-cloud a .n{color:var(--gold);font-size:11px;margin-left:4px}
+
+/* 榜单 */
+.rank-list{list-style:none;padding:0;margin:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.rank-list li{
+  display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;
+  padding:11px 16px;border-bottom:1px solid var(--line);margin:0;font-size:14px;
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-n{
+  font-family:var(--font);font-size:16px;font-weight:700;color:var(--ink-3);
+  text-align:center;font-variant-numeric:tabular-nums;
+}
+.rank-list li:nth-child(1) .rank-n{color:var(--accent);font-size:19px}
+.rank-list li:nth-child(2) .rank-n{color:var(--gold);font-size:18px}
+.rank-list li:nth-child(3) .rank-n{color:var(--teal);font-size:17px}
+.rank-name{color:var(--brand-deep);font-weight:600}
+.rank-name small{display:block;font-family:var(--font-sans);font-weight:400;font-size:12px;color:var(--ink-3);margin-top:1px}
+.rank-score{font-family:var(--font-sans);font-size:12.5px;color:var(--accent);font-weight:600;white-space:nowrap}
+
+/* 右栏 */
+.side-block{margin-bottom:18px}
+.side-block:last-child{margin-bottom:0}
+.hot-list{list-style:none;padding:0;margin:0;font-family:var(--font-sans);font-size:13px}
+.hot-list li{display:flex;gap:9px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);margin:0}
+.hot-list li:last-child{border-bottom:none}
+.hot-list .idx{font-family:var(--font);font-size:13.5px;color:var(--gold);font-weight:700;flex:none;width:16px}
+.hot-list a{color:var(--ink-2);text-decoration:none;line-height:1.5}
+.hot-list a:hover{color:var(--accent)}
+.hot-list .cnt{margin-left:auto;color:var(--ink-3);font-size:11.5px;flex:none}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--line-strong)}
+.timeline li{position:relative;padding-left:20px;margin-bottom:14px;margin-left:0;font-size:13px;font-family:var(--font-sans)}
+.timeline li:last-child{margin-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:1px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--brand);
+}
+.timeline time{display:block;font-size:11.5px;color:var(--ink-3);margin-bottom:2px}
+.timeline b{color:var(--brand-deep);font-weight:600}
+
+/* 字数/统计小条 */
+.stat-row{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:var(--paper);
+  border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow-sm);
+}
+.stat{text-align:center;font-family:var(--font-sans)}
+.stat b{display:block;font-family:var(--font);font-size:22px;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:11.5px;color:var(--ink-3)}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;padding:16px;background:#fdf1ec;border:1px solid #eccfc4;border-radius:var(--radius);
+  color:var(--accent);font-family:var(--font-sans);font-size:13.5px;margin-bottom:14px;
+}
+.no-result.show{display:block}
+.hidden-by-search{display:none !important}
+
+/* 页尾 */
+.site-footer{
+  margin-top:44px;background:linear-gradient(180deg,#2b2118,#221a13);color:#d8cbb6;
+  font-family:var(--font-sans);font-size:13px;
+}
+.footer-inner{max-width:var(--max);margin:0 auto;padding:40px 20px 24px}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding-bottom:26px;border-bottom:1px solid rgba(216,203,182,.18)}
+.footer-brand{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.footer-brand strong{font-family:var(--font);font-size:16px;color:#f3e4c8;font-weight:700}
+.footer-desc{font-size:12.5px;line-height:1.8;color:#a99c88;max-width:320px}
+.footer-col h4{font-family:var(--font-sans);font-size:12px;letter-spacing:.14em;color:#c19a4b;margin:0 0 12px;font-weight:600}
+.footer-col ul{list-style:none;padding:0;margin:0}
+.footer-col li{margin-bottom:8px}
+.footer-col a{color:#c9bda8;text-decoration:none;font-size:12.5px}
+.footer-col a:hover{color:#f3e4c8;text-decoration:underline}
+.footer-bottom{
+  padding-top:18px;display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:space-between;
+  font-size:11.5px;color:#8f8371;line-height:1.9;
+}
+.footer-bottom .fine a{color:#a99c88}
+.footer-note{
+  background:rgba(255,255,255,.04);border:1px solid rgba(216,203,182,.14);border-radius:var(--radius-sm);
+  padding:10px 14px;font-size:11.5px;color:#9d907c;margin-top:16px;line-height:1.8;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:50;width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--line-strong);background:var(--paper);color:var(--brand-deep);
+  box-shadow:var(--shadow-md);cursor:pointer;font-size:17px;display:none;align-items:center;justify-content:center;
+}
+.to-top.show{display:flex}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:160px minmax(0,1fr);}
+  .col-right{position:static;grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .col-right .side-block{margin-bottom:0}
+}
+@media (max-width:1024px){
+  :root{--sticky-h:92px}
+  .hero-inner{grid-template-columns:1fr;gap:26px;padding:34px 20px 30px}
+  .hero-art{min-height:250px;max-width:520px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .layout{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:24px}
+  .col-left{position:static}
+  .col-left .panel{padding:10px}
+  .chan-list{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;flex-wrap:nowrap}
+  .chan-list li{margin:0;flex:none}
+  .chan-list a{white-space:nowrap;background:#f7f1e6;border:1px solid var(--line)}
+  .chan-list a .num{display:none}
+  .col-right{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .search-wrap input{width:150px}
+}
+@media (max-width:860px){
+  .header-inner{gap:12px}
+  .main-nav{order:3;width:100%;margin-left:0;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .main-nav a{white-space:nowrap}
+  .site-header{position:static}
+  .announce{position:sticky;top:0}
+  :root{--sticky-h:52px}
+  .header-tools{margin-left:auto}
+  .quote-grid,.cmt-list,.col-right{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  body{font-size:15px}
+  .announce-inner{font-size:12px;gap:8px;padding:7px 14px}
+  .announce .ann-links{display:none}
+  .header-inner{padding:10px 14px}
+  .brand-mark{width:36px;height:36px}
+  .brand-text strong{font-size:15px}
+  .search-wrap input{width:128px;font-size:12.5px}
+  .btn-sub{padding:6px 12px;font-size:12px}
+  .layout{padding:18px 14px 0}
+  .hero-inner{padding:26px 14px 24px}
+  .hero h1{font-size:27px}
+  .hero-meta{gap:16px}
+  .hero-cta .btn-primary,.hero-cta .btn-ghost{flex:1;text-align:center;padding:10px 14px;font-size:13.5px}
+  .hero-card{display:none}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .sec-head h2{font-size:18.5px}
+  .overview,.deep{padding:18px 16px}
+  .deep p,.deep ul,.deep li,.overview p{font-size:14.5px}
+  .dyn-list li{grid-template-columns:1fr auto;gap:4px 10px}
+  .dyn-list li .dyn-sum{grid-column:1 / -1}
+  .dyn-time{font-size:11.5px}
+  .news{grid-template-columns:1fr}
+  .news img{width:100%;height:150px;min-height:0}
+  .news-body{padding:0 14px 13px}
+  .step{grid-template-columns:38px 1fr;padding:13px 14px;gap:11px}
+  .step-n{width:38px;height:38px;font-size:16px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:22px}
+  .footer-bottom{flex-direction:column;gap:8px}
+  .to-top{right:12px;bottom:14px;width:38px;height:38px}
+  .compare{font-size:12.5px}
+  .compare th,.compare td{padding:7px 8px}
+}
+@media (max-width:400px){
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:24px}
+  .search-wrap input{width:104px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== 吸顶公告条 ===== -->
+<div class="announce" role="region" aria-label="站内更新公告">
+  <div class="announce-inner">
+    <span class="dot" aria-hidden="true"></span>
+    <span><b>本周新增 14 篇</b>「第一次经历」纪实，含 3 篇首次独自旅行与 2 篇第一次登台手记</span>
+    <span class="ann-links">
+      <a href="/#latest">查看更新</a>
+      <a href="/#faq">投稿问答</a>
+    </span>
+  </div>
+</div>
+
+<!-- ===== 吸顶页头 ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/#top" aria-label="返回首页">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="手稿与笔尖标志">
+        <rect x="4" y="6" width="30" height="36" rx="4" fill="#f3e4c8" stroke="#7a4b2a" stroke-width="2"/>
+        <line x1="11" y1="15" x2="27" y2="15" stroke="#b5442c" stroke-width="2" stroke-linecap="round"/>
+        <line x1="11" y1="22" x2="27" y2="22" stroke="#7a4b2a" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+        <line x1="11" y1="29" x2="21" y2="29" stroke="#7a4b2a" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+        <path d="M36 12 L44 20 L32 40 L26 42 L28 34 Z" fill="#2f6a63" stroke="#224f49" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M34 16 L39 21" stroke="#cfe2dd" stroke-width="1.6"/>
+      </svg>
+      <span class="brand-text">
+        <strong>我试着把我第一次经历写出来</strong>
+        <span>FIRST TIME · 纪实写作社区</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="/#overview">领域概览</a>
+      <a href="/#featured">精选纪实</a>
+      <a href="/#latest">最新更新</a>
+      <a href="/#categories">分类入口</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">体验指南</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#comments">读者评论</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search-wrap">
+        <input id="siteSearch" type="search" placeholder="搜索条目、类型、作者" aria-label="站内搜索">
+        <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="#7a7264" stroke-width="2.2" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <button class="btn-sub" type="button" id="subBtn">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">No.01 · 初次体验纪实</div>
+      <h1>我试着把我第一次经历写出来</h1>
+      <p class="hero-lead">把人生里那些只发生一次的时刻，写成可以给别人读的故事。这里收集第一次独自旅行、第一次登台、第一次告别、第一次做成一件事的真实手记，也整理非虚构写作里最实用的开头、结构与取舍方法。</p>
+      <div class="hero-meta">
+        <span><b>1,286</b>篇已发布纪实</span>
+        <span><b>14</b>篇本周新增</span>
+        <span><b>38</b>位常驻作者</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn-primary" href="/#featured">阅读精选纪实</a>
+        <a class="btn-ghost" href="/#guide">看写作入门路径</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 460 340" role="img" aria-label="手稿纸页与批注线条构图">
+        <rect x="52" y="26" width="286" height="286" rx="10" fill="#fffdf9" stroke="#cfc3ad" stroke-width="2" transform="rotate(-4 195 169)"/>
+        <rect x="84" y="14" width="286" height="286" rx="10" fill="#fffaf0" stroke="#7a4b2a" stroke-width="2" transform="rotate(2 227 157)"/>
+        <line x1="112" y1="62" x2="330" y2="56" stroke="#b5442c" stroke-width="3" stroke-linecap="round"/>
+        <line x1="112" y1="92" x2="312" y2="86" stroke="#7a4b2a" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+        <line x1="112" y1="116" x2="326" y2="110" stroke="#7a4b2a" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+        <line x1="112" y1="140" x2="270" y2="135" stroke="#7a4b2a" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+        <line x1="112" y1="176" x2="318" y2="170" stroke="#2f6a63" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+        <line x1="112" y1="200" x2="290" y2="194" stroke="#7a4b2a" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+        <line x1="112" y1="224" x2="306" y2="218" stroke="#7a4b2a" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+        <circle cx="352" cy="238" r="34" fill="#f3e2da" stroke="#b5442c" stroke-width="2"/>
+        <path d="M338 238 L348 248 L368 226" stroke="#b5442c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M30 300 C 120 268, 250 318, 430 276" stroke="#c19a4b" stroke-width="2" fill="none" stroke-dasharray="6 7" opacity=".8"/>
+      </svg>
+      <div class="hero-card hc-1"><b>第一次独自坐夜车</b>作者 林砚 · 11-23 发布</div>
+      <div class="hero-card hc-2"><b>开篇技巧</b>从一句动作写起</div>
+      <div class="hero-card hc-3"><b>本周共读</b>《第一次搬家》</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 三栏主体 ===== -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="col-left" aria-label="频道索引">
+    <div class="panel panel-pad">
+      <p class="side-title">频道索引</p>
+      <ul class="chan-list">
+        <li><a class="active" href="/#overview">领域概览<span class="num">01</span></a></li>
+        <li><a href="/#featured">精选纪实<span class="num">02</span></a></li>
+        <li><a href="/#latest">最新更新<span class="num">03</span></a></li>
+        <li><a href="/#categories">分类入口<span class="num">04</span></a></li>
+        <li><a href="/#deep">深度解析<span class="num">05</span></a></li>
+        <li><a href="/#guide">体验指南<span class="num">06</span></a></li>
+        <li><a href="/#voices">作者证言<span class="num">07</span></a></li>
+        <li><a href="/#faq">常见问答<span class="num">08</span></a></li>
+        <li><a href="/#comments">读者评论<span class="num">09</span></a></li>
+        <li><a href="/#news">相关资讯<span class="num">10</span></a></li>
+        <li><a href="/#rank">本周榜单<span class="num">11</span></a></li>
+        <li><a href="/#reco">相关推荐<span class="num">12</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main">
+
+    <!-- 1 领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <h2>第一次经历纪实：写什么、怎么写、写给谁看</h2>
+        <span class="sec-note">约 460 字</span>
+      </div>
+      <div class="overview">
+        <p>「第一次经历」纪实，指的是把人生中某个不可复制的最初时刻，用第一人称完整还原出来的一类非虚构写作。它既不是日记，也不是散文，而是有明确场景、有时间线、有当事人的判断与情绪变化的故事。常见方向大致可以分成四组：出行类（第一次独自旅行、第一次坐夜车、第一次出国）、关系类（第一次告白、第一次告别、第一次和家人长谈）、能力类（第一次登台、第一次独立完成项目、第一次拿到驾照）以及身体与情绪类（第一次住院、第一次失眠、第一次在陌生城市哭出来）。</p>
+        <p>这四组的写作难点完全不同。出行类靠空间细节支撑，关系类靠对话和沉默，能力类靠失败次数和转折点，身体与情绪类则要处理「感受无法被转述」的问题。2026 年 11 月以来，站内阅读增长最快的是出行类与关系类，其中《第一次独自坐夜车》和《第一次给父亲写信》两篇在一周内被收藏超过 900 次。</p>
+        <p>如果你正准备动笔，最容易踩的坑是把「第一次」写成总结陈词：开头就下判断，中间按时间流水，结尾强行升华。更有效的方式是先找到那个具体瞬间——车门关上的声音、上台前手心的汗、对方沉默的三秒——再围绕它组织前后因果。本页后续的精选纪实、深度解析与体验指南，都围绕这一判断展开。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选纪实 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <h2>精选纪实：值得读的第一次</h2>
+        <span class="sec-note">9 篇 · 按热度排序</span>
+        <a class="more" href="/#rank">看完整榜单 →</a>
+      </div>
+      <div class="no-result" id="noResult">没有找到与当前关键词匹配的条目，试试「旅行」「告别」「登台」等类型词。</div>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="card" data-search="第一次独自坐夜车 出行 旅行 夜车 林砚">
+          <div class="card-thumb">
+            <span class="badge">出行</span>
+            <img src="https://picsum.photos/seed/diyici-yche17/400/300" width="400" height="300" loading="lazy" alt="第一次独自坐夜车的车厢窗口纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次独自坐夜车</h3>
+            <p>作者林砚记录 22 岁那年从郑州到西安的夜班硬座，重点不在目的地，而在凌晨三点邻座递来的半块面包与自己的戒心。</p>
+            <div class="tags"><span class="tag">出行</span><span class="tag warm">夜车</span><span class="tag">独处</span></div>
+            <div class="card-foot"><span class="heat">热度 9,240</span><span>11-23 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次给父亲写信 关系 家庭 书信 周迟">
+          <div class="card-thumb">
+            <span class="badge">关系</span>
+            <img src="https://picsum.photos/seed/diyici-xin22/400/300" width="400" height="300" loading="lazy" alt="第一次给父亲写信的手写信纸纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次给父亲写信</h3>
+            <p>周迟写自己 27 岁在异地出租屋里写了七页纸，最后只寄出两页。文章完整保留了被删掉的五页内容，是关系类写作的范本。</p>
+            <div class="tags"><span class="tag">关系</span><span class="tag warm">家庭</span><span class="tag">书信体</span></div>
+            <div class="card-foot"><span class="heat">热度 8,760</span><span>11-21 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次登台演讲 能力 演讲 舞台 苏禾">
+          <div class="card-thumb">
+            <span class="badge">能力</span>
+            <img src="https://picsum.photos/seed/diyici-dengtai09/400/300" width="400" height="300" loading="lazy" alt="第一次登台演讲的礼堂舞台纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次登台演讲</h3>
+            <p>苏禾把 400 人礼堂的七分钟拆成 11 个动作节点，从候场时数地砖到话筒回授的杂音，写清了紧张如何被具体动作消解。</p>
+            <div class="tags"><span class="tag">能力</span><span class="tag warm">登台</span><span class="tag">紧张管理</span></div>
+            <div class="card-foot"><span class="heat">热度 7,980</span><span>11-19 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次搬家独居 生活 独居 租房 陈默">
+          <div class="card-thumb">
+            <span class="badge">生活</span>
+            <img src="https://picsum.photos/seed/diyici-banjia31/400/300" width="400" height="300" loading="lazy" alt="第一次搬家独居的空房间与纸箱纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次搬家独居</h3>
+            <p>陈默记录 24 岁搬进 18 平米出租屋的第一晚：没有窗帘、没有热水壶，却第一次拥有整夜不被过问的时间。</p>
+            <div class="tags"><span class="tag">生活</span><span class="tag">独居</span><span class="tag warm">租房</span></div>
+            <div class="card-foot"><span class="heat">热度 7,410</span><span>11-18 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次在医院陪夜 身体 陪护 医院 何知">
+          <div class="card-thumb">
+            <span class="badge">身体</span>
+            <img src="https://picsum.photos/seed/diyici-yiyuan44/400/300" width="400" height="300" loading="lazy" alt="第一次在医院陪夜的走廊灯光纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次在医院陪夜</h3>
+            <p>何知写母亲手术那晚的六小时，全篇几乎没有形容词，靠输液速度、护士换班和自动售货机的响声推进，克制得让人难受。</p>
+            <div class="tags"><span class="tag">身体</span><span class="tag warm">陪护</span><span class="tag">克制叙事</span></div>
+            <div class="card-foot"><span class="heat">热度 7,050</span><span>11-16 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次带团讲解 能力 讲解 博物馆 顾南">
+          <div class="card-thumb">
+            <span class="badge">能力</span>
+            <img src="https://picsum.photos/seed/diyici-jiangjie12/400/300" width="400" height="300" loading="lazy" alt="第一次带团讲解的博物馆展厅纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次带团讲解</h3>
+            <p>顾南是博物馆志愿讲解员，第一次带 30 人团时把「青铜器」说成「青钢器」，她把那次口误和补救方式完整写了下来。</p>
+            <div class="tags"><span class="tag">能力</span><span class="tag">讲解</span><span class="tag warm">口误复盘</span></div>
+            <div class="card-foot"><span class="heat">热度 6,720</span><span>11-14 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次告白失败 关系 告白 青春期 沈屿">
+          <div class="card-thumb">
+            <span class="badge">关系</span>
+            <img src="https://picsum.photos/seed/diyici-gaobai28/400/300" width="400" height="300" loading="lazy" alt="第一次告白失败的校园黄昏走廊纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次告白失败</h3>
+            <p>沈屿写高三某个晚自习后的操场，重点不是被拒绝，而是拒绝之后两人如何继续做同桌。这篇被大量读者称为「最不煽情的告白文」。</p>
+            <div class="tags"><span class="tag">关系</span><span class="tag warm">告白</span><span class="tag">青春期</span></div>
+            <div class="card-foot"><span class="heat">热度 6,380</span><span>11-12 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次做一桌年夜饭 生活 烹饪 家庭 孟秋">
+          <div class="card-thumb">
+            <span class="badge">生活</span>
+            <img src="https://picsum.photos/seed/diyici-nianyefan05/400/300" width="400" height="300" loading="lazy" alt="第一次做一桌年夜饭的厨房灶台纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次做一桌年夜饭</h3>
+            <p>孟秋从腊月廿八备菜写到除夕上桌，八道菜里有三道翻车。文章附了完整采购清单和时间表，实用性与叙事性兼具。</p>
+            <div class="tags"><span class="tag">生活</span><span class="tag">烹饪</span><span class="tag warm">家庭</span></div>
+            <div class="card-foot"><span class="heat">热度 6,010</span><span>11-10 更新</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="第一次在陌生城市哭 情绪 城市 孤独 叶蓝">
+          <div class="card-thumb">
+            <span class="badge">情绪</span>
+            <img src="https://picsum.photos/seed/diyici-ku37/400/300" width="400" height="300" loading="lazy" alt="第一次在陌生城市哭的地铁站口夜色纪实封面">
+          </div>
+          <div class="card-body">
+            <h3>第一次在陌生城市哭</h3>
+            <p>叶蓝写 25 岁在成都地铁二号线出口蹲下的十分钟，用周围的声音和气味还原情绪，没有一句「我很孤独」。</p>
+            <div class="tags"><span class="tag">情绪</span><span class="tag warm">城市</span><span class="tag">感官写作</span></div>
+            <div class="card-foot"><span class="heat">热度 5,860</span><span>11-08 更新</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="latest">
+      <div class="sec-head">
+        <h2>最新更新：今天与本周上线的第一次</h2>
+        <span class="sec-note">10 条 · 截至 11-25</span>
+      </div>
+      <ul class="dyn-list">
+        <li><span class="dyn-time">今天 09:30</span><span><b>《第一次独自坐红眼航班》</b><span class="dyn-sum">作者陆青，记录凌晨四点的机场安检与邻座婴儿的整夜哭闹。</span></span><span class="dyn-kind">新发布</span></li>
+        <li><span class="dyn-time">今天 08:12</span><span><b>《第一次给父亲写信》</b><span class="dyn-sum">更新第七页删改对照，附作者手写原稿扫描说明。</span></span><span class="dyn-kind">修订</span></li>
+        <li><span class="dyn-time">昨天 21:10</span><span><b>《第一次登台演讲》</b><span class="dyn-sum">新增「上台前 90 秒」音频文字稿，共 640 字。</span></span><span class="dyn-kind">增补</span></li>
+        <li><span class="dyn-time">昨天 18:44</span><span><b>第一次经历写作共读会</b><span class="dyn-sum">第 6 期主题定为「如何写出第一次的身体感」，报名 128 人已满。</span></span><span class="dyn-kind">活动</span></li>
+        <li><span class="dyn-time">11-23 16:20</span><span><b>《第一次搬家独居》</b><span class="dyn-sum">作者陈默补充了 18 平米房间的平面图与家具清单。</span></span><span class="dyn-kind">增补</span></li>
+        <li><span class="dyn-time">11-22 11:05</span><span><b>《第一次在医院陪夜》</b><span class="dyn-sum">进入本周编辑推荐位，评论区新增 46 条陪护经历分享。</span></span><span class="dyn-kind">推荐</span></li>
+        <li><span class="dyn-time">11-21 19:38</span><span><b>《第一次告白失败》</b><span class="dyn-sum">作者沈屿回应读者提问：为什么没有写对方的反应。</span></span><span class="dyn-kind">回应</span></li>
+        <li><span class="dyn-time">11-19 14:02</span><span><b>《第一次带团讲解》</b><span class="dyn-sum">补充了博物馆志愿讲解的岗前培训流程与考核标准。</span></span><span class="dyn-kind">增补</span></li>
+        <li><span class="dyn-time">11-17 20:15</span><span><b>《第一次做一桌年夜饭》</b><span class="dyn-sum">附上八道菜的采购清单 Excel 版本，可按人数换算。</span></span><span class="dyn-kind">资源</span></li>
+        <li><span class="dyn-time">11-15 10:40</span><span><b>《第一次在陌生城市哭》</b><span class="dyn-sum">被收录进「情绪写作」专题，专题页新增 9 篇同类纪实。</span></span><span class="dyn-kind">收录</span></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="categories">
+      <div class="sec-head">
+        <h2>分类入口：按人生场景找第一次</h2>
+        <span class="sec-note">8 个垂类</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="/#featured"><b>出行与旅行</b><span>独自旅行、夜车、红眼航班、第一次出国</span><span class="cat-n">186 篇</span></a>
+        <a class="cat" href="/#featured"><b>关系与家庭</b><span>告白、告别、给父母写信、第一次和解</span><span class="cat-n">214 篇</span></a>
+        <a class="cat" href="/#featured"><b>能力与职业</b><span>第一次登台、带团、独立交付项目</span><span class="cat-n">172 篇</span></a>
+        <a class="cat" href="/#featured"><b>身体与情绪</b><span>住院陪夜、失眠、陌生城市里哭出来</span><span class="cat-n">158 篇</span></a>
+        <a class="cat" href="/#featured"><b>生活与独居</b><span>搬家、做饭、养第一只猫、独自过年</span><span class="cat-n">146 篇</span></a>
+        <a class="cat" href="/#deep"><b>写作方法</b><span>开头、结构、对话还原、删改对照</span><span class="cat-n">92 篇</span></a>
+        <a class="cat" href="/#voices"><b>作者证言</b><span>写完之后发生了什么、被谁读到</span><span class="cat-n">64 篇</span></a>
+        <a class="cat" href="/#faq"><b>投稿问答</b><span>字数、隐私处理、修改流程、稿酬说明</span><span class="cat-n">38 条</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：第一次经历怎么写才不流水账</h2>
+        <span class="sec-note">约 860 字</span>
+      </div>
+      <div class="deep">
+        <p>「第一次」是天然的好题材，因为它自带冲突：你不知道接下来会发生什么，读者也愿意跟着你一起不知道。但大部分初稿会把这种优势浪费掉——按时间顺序把当天做过的事列一遍，读起来像行程记录。真正让一篇第一次经历站得住的，是三个具体的写作决定：选哪个瞬间作为支点、用什么材料还原它、以及在哪里停笔。</p>
+
+        <h3>一、先选支点，再决定叙事顺序</h3>
+        <p>支点就是那个「如果删掉，整篇就不成立」的瞬间。它通常很小：第一次登台时话筒突然没声的两秒，第一次搬家时把钥匙插进新门锁的阻力，第一次给父亲写信时写到称呼停住的笔尖。找到支点之后，叙事顺序可以自由调整，不必从早上起床写起。</p>
+        <ul>
+          <li>支点前置：开头直接给那个瞬间，再倒回去交代怎么走到这一步。</li>
+          <li>支点中置：前半段铺陈期待与准备，到支点处急转，后半段写余波。</li>
+          <li>支点后置：全篇按时间推进，把支点放在结尾前一段，用留白收束。</li>
+        </ul>
+        <p>站内阅读完成率最高的《第一次独自坐夜车》用的是支点中置：前 600 字写买票和上车，中间写凌晨三点邻座递面包，后面 800 字写自己为什么没接。三种顺序没有优劣，但一定要在动笔前定下来。</p>
+
+        <h3>二、用可验证的材料替代形容词</h3>
+        <p>「我很紧张」是结论，「我数了 11 遍地砖」是材料。第一次经历的说服力几乎全部来自材料密度。可用的材料大致分四类：</p>
+        <table class="compare">
+          <thead>
+            <tr><th>材料类型</th><th>具体例子</th><th>适合支撑</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>数字与时间</td><td>候场 40 分钟、输液 90 滴/分</td><td>紧张、等待、煎熬</td></tr>
+            <tr><td>声音与气味</td><td>话筒回授、消毒水、楼道里的炒菜味</td><td>场景可信度</td></tr>
+            <tr><td>对话原文</td><td>「你确定吗」这句问了三次</td><td>关系张力</td></tr>
+            <tr><td>身体动作</td><td>手心出汗、数地砖、反复拉行李箱拉链</td><td>情绪外化</td></tr>
+          </tbody>
+        </table>
+        <p>四类材料不必全用，一篇 2000 字左右的纪实有 6 到 9 处高密度材料就足够。密度过高会变成清单，反而稀释支点。</p>
+
+        <h3>三、第一次与第二次的差异，是天然的对照结构</h3>
+        <p>很多写作者会忽略：第一次经历的价值，往往要等到第二次发生之后才显现。你可以在同一篇里加入简短的对照段落——第二次坐夜车时你主动买了卧铺，第二次登台前你不再数地砖。这种对照能让读者看见变化，比直接写「我成长了」有效得多。</p>
+        <div class="pullquote">「第一次」不是终点，它是你后来所有同类经历的参照系。写作的任务，是把那个参照系钉在纸上。</div>
+
+        <h3>四、在哪里停笔</h3>
+        <p>最常见的败笔是结尾强行升华。判断标准很简单：如果最后两段可以整段删掉而不影响读者理解，就删掉。理想的结尾通常停在一个动作或一句没说完的话上，例如《第一次在医院陪夜》的最后一句是「我把椅子搬到床边，坐下来，等她醒」。没有总结，但读者知道发生了什么。</p>
+        <p>另外两个技术细节值得注意。第一，人称要稳定，不要在中途从「我」跳到「你」；第二，涉及他人的部分要做隐私处理，站内投稿要求对非公众人物的姓名、单位、可识别病史做改写，这是发布前的硬性流程，不是可选项。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <h2>体验指南：从读到写的四步路径</h2>
+        <span class="sec-note">按顺序执行</span>
+      </div>
+      <div class="guide">
+        <div class="step">
+          <div class="step-n">1</div>
+          <div>
+            <h3>先读三篇同类型纪实，建立比较基准</h3>
+            <p>如果你的第一次属于出行类，先读《第一次独自坐夜车》《第一次独自坐红眼航班》《第一次出国转机》三篇。同类型连读能让你快速看出哪种写法有效、哪种是流水账，比零散阅读效率高得多。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-n">2</div>
+          <div>
+            <h3>判断这个第一次值不值得写满 2000 字</h3>
+            <p>三个判断依据：有没有一个具体支点瞬间；能不能回忆起至少 6 处材料（数字、声音、对话、动作）；事后有没有第二次经历可以对照。三条中满足两条就值得写，只满足一条建议先写 800 字短篇试水。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-n">3</div>
+          <div>
+            <h3>选一个开头，先写完再改</h3>
+            <p>可用的开头有三种：动作开头（「我把行李箱拉链拉了第三次」）、对话开头（「你确定要一个人去？」）、场景开头（「凌晨三点的硬座车厢只剩两盏灯」）。选定后不要在写作中途更换，先出完整初稿，结构问题留到第二稿处理。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-n">4</div>
+          <div>
+            <h3>删改对照，再做隐私处理</h3>
+            <p>初稿完成后至少做一轮删改：删掉所有总结句、删掉重复的情绪描述、把形容词替换成材料。随后处理他人隐私，改写姓名与可识别信息，最后再对照站内投稿字数区间（800—4000 字）确认篇幅。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 作者证言 -->
+    <section class="section" id="voices">
+      <div class="sec-head">
+        <h2>作者证言：写完之后发生了什么</h2>
+        <span class="sec-note">4 位常驻作者</span>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>写《第一次给父亲写信》之前，我以为重点是那封没寄出的信。写完才发现，重点是写信时窗外那台一直在响的空调外机。删掉五页之后，文章才第一次变得诚实。</p>
+          <cite>周迟 · 关系类作者，已发布 11 篇</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>《第一次登台演讲》发出去之后，收到最多的留言不是「我也紧张」，而是「原来数地砖真的有用」。这让我确认，具体动作比情绪描述更能被读者带走。</p>
+          <cite>苏禾 · 能力类作者，已发布 7 篇</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>我写陪夜那篇时，刻意把所有形容词删了两遍。有读者说读起来太冷，但我觉得那晚本来就是冷的。写作有时要接受被误解。</p>
+          <cite>何知 · 身体与情绪类作者，已发布 9 篇</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>第一次搬家那篇我改了四稿，前三稿都在写「自由」，第四稿才开始写房间的具体尺寸。改完之后阅读完成率从 41% 涨到 68%，数据比自我感觉可靠。</p>
+          <cite>陈默 · 生活类作者，已发布 14 篇</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 8 FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <h2>常见问答：关于第一次经历写作</h2>
+        <span class="sec-note">6 个高频问题</span>
+      </div>
+      <div class="faq">
+        <details class="qa">
+          <summary>第一次经历纪实一般写多长比较合适？</summary>
+          <div class="qa-body">
+            <p>站内发布区间是 800—4000 字，但实际阅读数据显示 1500—2500 字的完成率最高。低于 800 字往往撑不起支点，超过 3000 字则需要足够多的材料密度，否则后半段容易变成重复叙述。</p>
+            <p>如果你不确定，先写 1200 字版本，看支点是否清楚，再决定是否扩写。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>「第一次独自旅行」和「第一次坐夜车」这类题材有什么区别？</summary>
+          <div class="qa-body">
+            <p>前者是范围更大的类型，通常包含多个场景与多次决策，适合 2500 字以上；后者是单一场景，支点集中，适合 1500 字左右。写作难度上前者更难组织结构，后者更容易写出密度。</p>
+            <p>建议新手从单一场景切入，熟练后再写复合型题材。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>第一次接触这类纪实，从哪一篇开始读比较好？</summary>
+          <div class="qa-body">
+            <p>如果你只是想感受写法，从《第一次独自坐夜车》开始，它的支点中置结构最清晰；如果你想找可模仿的模板，读《第一次登台演讲》，它把过程拆成了可复用的动作节点；如果你在准备写家庭题材，先读《第一次给父亲写信》。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>写第一次经历时，怎么处理涉及家人和朋友的隐私？</summary>
+          <div class="qa-body">
+            <p>站内要求对非公众人物做三重处理：姓名改写、单位与地点模糊化、可识别病史或纠纷细节做合并或省略。处理后需在文末注明「文中人物为化名，部分细节已做处理」。</p>
+            <p>如果当事人明确反对发布，建议改写为虚构化处理或暂缓发布，这一条没有例外。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>「第一次」类文章的评判标准通常是什么？</summary>
+          <div class="qa-body">
+            <p>编辑侧主要看四点：支点是否明确、材料密度是否足够、人称与时间线是否稳定、结尾是否克制。读者侧更看两点：能不能代入、有没有具体可记住的细节。</p>
+            <p>两者重合度最高的是「材料密度」，这也是最容易通过练习提升的一项。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>投稿后多久会收到修改意见？可以改几次？</summary>
+          <div class="qa-body">
+            <p>常规流程是 5 个工作日内给出初审意见，修改轮次一般不超过两轮。若涉及隐私处理或事实核对，会额外增加一轮确认。</p>
+            <p>超过 10 个工作日未收到回复，可通过投稿入口的站内留言查询进度。</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 9 评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <h2>读者评论：他们在这些第一次里看到了什么</h2>
+        <span class="sec-note">16 条 · 近 30 天</span>
+      </div>
+      <div class="cmt-list">
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a4b2a">阿</span><b>阿柘</b><time>11-25 10:12</time></div><p>《第一次独自坐夜车》里那段没接面包的描写，把戒备心写得太准了。我当年也是没接。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6a63">林</span><b>林间有雾</b><time>11-24 22:40</time></div><p>想问一下《第一次给父亲写信》删掉的五页会不会单独发？很想看完整版。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b5442c">周</span><b>周小满</b><time>11-24 19:03</time></div><p>《第一次登台演讲》的 11 个动作节点我抄下来了，下周答辩用得上，谢谢作者。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c19a4b">陈</span><b>陈见山</b><time>11-23 21:17</time></div><p>陪夜那篇读完缓了很久。全篇没有一句抒情，但每一句都在抒情。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5a3418">苏</span><b>苏打水</b><time>11-23 15:52</time></div><p>搬家那篇的平面图太实用了，18 平米确实能这么摆，我照着改了书桌位置。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a4b2a">何</span><b>何处是归程</b><time>11-22 23:08</time></div><p>告白失败那篇有点平淡，可能我对这个题材期待太高了。不过操场那段写得真好。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6a63">叶</span><b>叶蓝蓝</b><time>11-22 11:36</time></div><p>陌生城市哭那篇的气味描写让我想起自己在广州的那晚，地铁口确实有股潮湿的味。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b5442c">顾</span><b>顾南风</b><time>11-21 20:44</time></div><p>带团讲解把口误写出来需要勇气。我讲解三年了，还是不敢写第一次。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c19a4b">孟</span><b>孟秋实</b><time>11-21 09:20</time></div><p>年夜饭的采购清单能按人数换算这点很贴心，今年准备照着做一次。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5a3418">沈</span><b>沈屿之</b><time>11-20 18:31</time></div><p>回应读者那条我也看了，不写对方反应确实更克制，学到了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a4b2a">陆</span><b>陆青禾</b><time>11-19 22:05</time></div><p>红眼航班那篇的婴儿哭闹写得太真实了，我上周刚经历一次，完全一样。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6a63">白</span><b>白露未晞</b><time>11-18 14:47</time></div><p>深度解析那节关于支点中置的讲法很实用，我按这个改了自己的稿子，结构清楚多了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b5442c">郑</span><b>郑一鸣</b><time>11-17 20:19</time></div><p>想问共读会还会开第 7 期吗？第 6 期没抢到名额。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c19a4b">温</span><b>温以宁</b><time>11-16 16:33</time></div><p>材料密度那段说得好。我之前写第一次面试，全是「我很紧张」，现在知道该怎么改了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5a3418">许</span><b>许知遥</b><time>11-15 12:58</time></div><p>隐私处理那条建议置顶，很多人写家庭题材真的会忽略这一点。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a4b2a">方</span><b>方寸之间</b><time>11-14 08:41</time></div><p>整体质量很高，就是出行类占比有点多，希望多来点身体与情绪类的长篇。</p></div>
+      </div>
+    </section>
+
+    <!-- 10 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <h2>相关资讯：新条目、专题与规则调整</h2>
+        <span class="sec-note">6 条 · 11 月</span>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-hongyan03/600/400" width="600" height="400" loading="lazy" alt="红眼航班纪实专题配图">
+          <div class="news-body">
+            <h3>「第一次独自坐红眼航班」上线，出行类新增支线</h3>
+            <p>陆青的新作补齐了夜间出行题材，编辑同步开放「夜行交通」子分类，目前已收录 23 篇。</p>
+            <div class="news-meta"><span>2026-11-25</span><span>新条目</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-gongdu07/600/400" width="600" height="400" loading="lazy" alt="第一次经历写作共读会现场配图">
+          <div class="news-body">
+            <h3>第 6 期共读会报名满额，主题定为「身体感」</h3>
+            <p>本期共读选入《第一次在医院陪夜》《第一次登台演讲》两篇，围绕如何写出身体反应展开讨论。</p>
+            <div class="news-meta"><span>2026-11-24</span><span>活动</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-yinsi11/600/400" width="600" height="400" loading="lazy" alt="投稿隐私处理规范调整配图">
+          <div class="news-body">
+            <h3>投稿隐私处理规范更新，新增病史与纠纷条款</h3>
+            <p>新规要求涉及可识别病史、家庭纠纷的内容做合并或省略处理，并在文末统一注明化名说明。</p>
+            <div class="news-meta"><span>2026-11-22</span><span>规则</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-banjia19/600/400" width="600" height="400" loading="lazy" alt="独居生活纪实专题配图">
+          <div class="news-body">
+            <h3>独居生活专题扩容，新增 9 篇第一次搬家纪实</h3>
+            <p>专题聚焦 22—28 岁人群的首次独居经验，包含租房踩坑、水电开户与第一晚失眠记录。</p>
+            <div class="news-meta"><span>2026-11-20</span><span>专题</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-pinglun25/600/400" width="600" height="400" loading="lazy" alt="评论区陪护经历讨论配图">
+          <div class="news-body">
+            <h3>陪夜一文评论区新增 46 条陪护经历，形成讨论串</h3>
+            <p>读者围绕「医院陪夜要不要带折叠床」展开讨论，编辑已整理成实用清单附于原文末尾。</p>
+            <div class="news-meta"><span>2026-11-18</span><span>社区</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-qingxu31/600/400" width="600" height="400" loading="lazy" alt="情绪写作专题配图">
+          <div class="news-body">
+            <h3>「情绪写作」专题收录 9 篇同类纪实，主打感官还原</h3>
+            <p>专题强调用声音、气味、触感替代情绪形容词，入选作品平均阅读完成率高于站内均值 17%。</p>
+            <div class="news-meta"><span>2026-11-15</span><span>专题</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 11 本周榜单 -->
+    <section class="section" id="rank">
+      <div class="sec-head">
+        <h2>本周榜单：第一次经历阅读与收藏排行</h2>
+        <span class="sec-note">11-19 至 11-25</span>
+      </div>
+      <ol class="rank-list">
+        <li><span class="rank-n">1</span><span class="rank-name">第一次独自坐夜车<small>林砚 · 出行类</small></span><span class="rank-score">9,240</span></li>
+        <li><span class="rank-n">2</span><span class="rank-name">第一次给父亲写信<small>周迟 · 关系类</small></span><span class="rank-score">8,760</span></li>
+        <li><span class="rank-n">3</span><span class="rank-name">第一次登台演讲<small>苏禾 · 能力类</small></span><span class="rank-score">7,980</span></li>
+        <li><span class="rank-n">4</span><span class="rank-name">第一次搬家独居<small>陈默 · 生活类</small></span><span class="rank-score">7,410</span></li>
+        <li><span class="rank-n">5</span><span class="rank-name">第一次在医院陪夜<small>何知 · 身体类</small></span><span class="rank-score">7,050</span></li>
+        <li><span class="rank-n">6</span><span class="rank-name">第一次带团讲解<small>顾南 · 能力类</small></span><span class="rank-score">6,720</span></li>
+        <li><span class="rank-n">7</span><span class="rank-name">第一次告白失败<small>沈屿 · 关系类</small></span><span class="rank-score">6,380</span></li>
+        <li><span class="rank-n">8</span><span class="rank-name">第一次做一桌年夜饭<small>孟秋 · 生活类</small></span><span class="rank-score">6,010</span></li>
+      </ol>
+    </section>
+
+    <!-- 12 相关推荐 -->
+    <section class="section" id="reco">
+      <div class="sec-head">
+        <h2>相关推荐：可以延伸阅读的方向</h2>
+        <span class="sec-note">8 个方向</span>
+      </div>
+      <div class="reco-cloud">
+        <a href="/#featured">第一次独自出国转机<span class="n">23</span></a>
+        <a href="/#featured">第一次和父母长谈<span class="n">18</span></a>
+        <a href="/#deep">开头三种写法对照<span class="n">12</span></a>
+        <a href="/#featured">第一次养一只猫<span class="n">27</span></a>
+        <a href="/#deep">对话还原与隐私改写<span class="n">9</span></a>
+        <a href="/#featured">第一次拿到驾照上路<span class="n">15</span></a>
+        <a href="/#voices">写完之后被谁读到<span class="n">11</span></a>
+        <a href="/#featured">第一次独自过年<span class="n">21</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="col-right" aria-label="辅助信息">
+
+    <div class="side-block panel panel-pad">
+      <p class="side-title">正在热读</p>
+      <ul class="hot-list">
+        <li><span class="idx">1</span><a href="/#featured">第一次独自坐夜车</a><span class="cnt">9.2k</span></li>
+        <li><span class="idx">2</span><a href="/#featured">第一次给父亲写信</a><span class="cnt">8.7k</span></li>
+        <li><span class="idx">3</span><a href="/#featured">第一次登台演讲</a><span class="cnt">7.9k</span></li>
+        <li><span class="idx">4</span><a href="/#featured">第一次搬家独居</a><span class="cnt">7.4k</span></li>
+        <li><span class="idx">5</span><a href="/#featured">第一次在医院陪夜</a><span class="cnt">7.0k</span></li>
+        <li><span class="idx">6</span><a href="/#featured">第一次带团讲解</a><span class="cnt">6.7k</span></li>
+      </ul>
+    </div>
+
+    <div class="side-block panel panel-pad">
+      <p class="side-title">投稿时间线</p>
+      <ul class="timeline">
+        <li><time>11-25 09:30</time><b>红眼航班新作上线</b>，出行类支线开放</li>
+        <li><time>11-24 18:00</time><b>第 6 期共读会</b>报名满额</li>
+        <li><time>11-22 14:20</time><b>隐私处理规范</b>更新生效</li>
+        <li><time>11-20 10:05</time><b>独居生活专题</b>扩容至 146 篇</li>
+        <li><time>11-18 16:40</time><b>陪夜讨论串</b>整理为实用清单</li>
+      </ul>
+    </div>
+
+    <div class="side-block panel panel-pad">
+      <p class="side-title">站内数据</p>
+      <div class="stat-row" style="border:none;box-shadow:none;padding:0;grid-template-columns:1fr 1fr;gap:14px">
+        <div class="stat"><b>1,286</b><span>已发布纪实</span></div>
+        <div class="stat"><b>38</b><span>常驻作者</span></div>
+        <div class="stat"><b>14</b><span>本周新增</span></div>
+        <div class="stat"><b>2.1 万</b><span>月度读者</span></div>
+      </div>
+    </div>
+
+  </aside>
+</div>
+
+<!-- ===== 页尾 ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <svg width="34" height="34" viewBox="0 0 48 48" role="img" aria-label="手稿与笔尖标志">
+            <rect x="4" y="6" width="30" height="36" rx="4" fill="#3a2d1f" stroke="#c19a4b" stroke-width="2"/>
+            <line x1="11" y1="15" x2="27" y2="15" stroke="#e8c27a" stroke-width="2" stroke-linecap="round"/>
+            <line x1="11" y1="22" x2="27" y2="22" stroke="#a99c88" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M36 12 L44 20 L32 40 L26 42 L28 34 Z" fill="#2f6a63" stroke="#cfe2dd" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+          <strong>我试着把我第一次经历写出来</strong>
+        </div>
+        <p class="footer-desc">一个专注「第一次经历」纪实写作的中文社区。把只发生一次的时刻写成能被人读到的故事，记录出行、关系、能力、身体与生活里的初次体验。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="/#overview">领域概览</a></li>
+          <li><a href="/#featured">精选纪实</a></li>
+          <li><a href="/#latest">最新更新</a></li>
+          <li><a href="/#categories">分类入口</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>写作与参与</h4>
+        <ul>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">体验指南</a></li>
+          <li><a href="/#voices">作者证言</a></li>
+          <li><a href="/#faq">投稿问答</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="/#comments">读者评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#rank">本周榜单</a></li>
+          <li><a href="/#reco">相关推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="fine">© 2026 我试着把我第一次经历写出来 · 纪实写作社区　内容均为作者原创投稿，文中人物已做化名与隐私处理。</div>
+      <div class="fine">阅读数据统计截至 2026-11-25 · 榜单每周三更新 · 投稿审阅周期 5 个工作日</div>
+    </div>
+    <div class="footer-note">说明：站内展示的热度、收藏与阅读数据为社区统计口径，用于呈现内容关注度，不代表任何外部排名。涉及他人隐私的投稿在发布前统一做化名与细节模糊处理。</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 站内搜索：过滤精选纪实卡片 */
+  var input = document.getElementById('siteSearch');
+  var grid = document.getElementById('featuredGrid');
+  var noResult = document.getElementById('noResult');
+
+  function runSearch(){
+    if(!input || !grid) return;
+    var q = (input.value || '').trim().toLowerCase();
+    var cards = grid.querySelectorAll('.card');
+    var shown = 0;
+    cards.forEach(function(card){
+      var hay = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+      var hit = !q || hay.toLowerCase().indexOf(q) !== -1;
+      card.classList.toggle('hidden-by-search', !hit);
+      if(hit) shown++;
+    });
+    if(noResult){
+      noResult.classList.toggle('show', q !== '' && shown === 0);
+    }
+  }
+  if(input){
+    input.addEventListener('input', runSearch);
+    input.addEventListener('search', runSearch);
+  }
+
+  /* 投稿入口：滚动到 FAQ 并提示 */
+  var subBtn = document.getElementById('subBtn');
+  if(subBtn){
+    subBtn.addEventListener('click', function(){
+      var faq = document.getElementById('faq');
+      if(faq){
+        faq.scrollIntoView({behavior:'smooth', block:'start'});
+        var first = faq.querySelector('details.qa');
+        if(first) first.setAttribute('open','');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 600);
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+                                                                                                                                                                                              </html>
